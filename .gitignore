@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# TensorFlow model files
+*.h5
+*.hdf5
+saved_models/
+checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Generated output
+model_accuracy.txt
